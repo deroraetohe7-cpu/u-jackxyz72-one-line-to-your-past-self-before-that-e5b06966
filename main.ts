@@ -10,8 +10,8 @@ import { join } from "node:path";
 // The line: a specific trade, a specific price, a specific moment.
 const ENTRY =
   "Hey, past me — that 'generational buying opportunity' at $52k? " +
-  "In 48 hours BTC taps $40,800 and your portfolio becomes a crime scene. " +
-  "Sell half now, thank me later.";
+  "In 48 hours BTC taps $40,800, your leverage evaporates, and your " +
+  "portfolio becomes a crime scene. Sell half now, thank me later.";
 
 function main(): void {
   // Gate: 1-280 chars, not only whitespace, exactly one line.

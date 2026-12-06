@@ -10,7 +10,7 @@ warning that would have saved me.
 Entry: [One Line to Your Past Self Before That Trade](https://make.fun/bounty/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
 
 > Hey, past me — that 'generational buying opportunity' at $52k? In 48 hours
-> BTC taps $40,800 and your portfolio becomes a crime scene. Sell half now,
-> thank me later.
+> BTC taps $40,800, your leverage evaporates, and your portfolio becomes a
+> crime scene. Sell half now, thank me later.
 
 Run with Node 22: `node main.ts` writes the line to `/output/entry.txt`.
